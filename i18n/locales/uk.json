@@ -1,0 +1,43 @@
+{
+  "FEMALE": "Жіноче",
+  "GENDER_NEUTRAL": "Неорієнтоване",
+  "MALE": "Чоловіче",
+  "CHILDREN": "Дитячі",
+  "BANNER": "Скидки до -20% цю неділю!",
+  "BRANDS": "Бренди",
+  "CLOTHES": "Одяг",
+  "SHOES": "Ніжки",
+  "ACCESSORIES": "Аксесуари",
+  "DECORATIONS": "Декоративні",
+  "COSMETICS": "Косметика",
+  "BESPOKE": "Беспокой",
+  "MSMGZN": "MSMGZN",
+
+  "FOOTER_BUYERS": "Покупцям",
+  "FOOTER_DELIVERY": "Доставка",
+  "FOOTER_PAYMENT": "Оплата",
+  "FOOTER_WARRANTY": "Гарантія",
+  "FOOTER_RETURNS": "Повернення та обмін",
+  "FOOTER_PRIVACY": "Політика конфіденційності",
+
+  "FOOTER_COMPANY": "Про компанію",
+  "FOOTER_ABOUT": "Про нас",
+  "FOOTER_CONTACTS": "Контакти",
+  "FOOTER_PARTNERSHIP": "Партнерство",
+  "FOOTER_CAREERS": "Вакансії",
+  "FOOTER_BLOG": "Блог",
+
+  "FOOTER_WE_ARE_HERE": "Ми тут",
+
+  "FOOTER_FORM_TITLE": "Не пропустіть розпродаж",
+  "FOOTER_FORM_DESCRIPTION": "Підпишіться на стильну розсилку від МОСМО, щоб отримати пріоритетний доступ до розпродажу та ексклюзивних новинок.",
+  "FOOTER_FORM_EMAIL_PLACEHOLDER": "Ваш e-mail",
+  "FOOTER_FORM_AGREE": "Я приймаю умови розсилки",
+  "FOOTER_FORM_SUBMIT": "Підписатись",
+  "FOOTER_FORM_EMAIL_INVALID": "Введіть коректний e-mail",
+  "FOOTER_FORM_AGREE_REQUIRED": "Необхідно прийняти умови розсилки",
+  "FOOTER_FORM_ERROR": "Помилка підписки",
+
+  "SEARCH": "Пошук",
+  "WISHLIST": "Вішліст"
+}

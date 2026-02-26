@@ -1,0 +1,43 @@
+{
+ "FEMALE": "Female",
+ "GENDER_NEUTRAL": "Gender-Neutral",
+ "MALE": "Male",
+ "CHILDREN": "Children",
+ "BANNER": "Discounts up to -20% this Sunday!",
+ "BRANDS": "Brands",
+ "CLOTHES": "Clothes",
+ "SHOES": "Shoes",
+ "ACCESSORIES": "Accessories",
+ "DECORATIONS": "Decorations",
+ "COSMETICS": "Cosmetics",
+ "BESPOKE": "Bespoke",
+ "MSMGZN": "MSMGZN",
+
+ "FOOTER_BUYERS": "For Buyers",
+ "FOOTER_DELIVERY": "Delivery",
+ "FOOTER_PAYMENT": "Payment",
+ "FOOTER_WARRANTY": "Warranty",
+ "FOOTER_RETURNS": "Returns & Exchanges",
+ "FOOTER_PRIVACY": "Privacy Policy",
+
+ "FOOTER_COMPANY": "Company",
+ "FOOTER_ABOUT": "About Us",
+ "FOOTER_CONTACTS": "Contacts",
+ "FOOTER_PARTNERSHIP": "Partnership",
+ "FOOTER_CAREERS": "Careers",
+ "FOOTER_BLOG": "Blog",
+
+ "FOOTER_WE_ARE_HERE": "We're Here",
+
+ "FOOTER_FORM_TITLE": "Don't Miss the Sale",
+ "FOOTER_FORM_DESCRIPTION": "Subscribe to the stylish MOSMO newsletter to get priority access to sales and exclusive new arrivals.",
+ "FOOTER_FORM_EMAIL_PLACEHOLDER": "Your e-mail",
+ "FOOTER_FORM_AGREE": "I accept the mailing terms",
+ "FOOTER_FORM_SUBMIT": "Subscribe",
+ "FOOTER_FORM_EMAIL_INVALID": "Enter a valid e-mail",
+ "FOOTER_FORM_AGREE_REQUIRED": "You must accept the mailing terms",
+ "FOOTER_FORM_ERROR": "Subscription error",
+
+ "SEARCH": "Search",
+ "WISHLIST": "Wishlist"
+}

@@ -1,0 +1,7 @@
+@use "variables";
+
+.container {
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  max-width: var(--container-max-width);
+}
